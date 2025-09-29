@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daftar Kehadiran</title>
+</head>
+<body>
+  <h2>Program Daftar Kehadiran</h2>
+
+  <script>
+    // input jumlah siswa (misalnya 20)
+    let jumlahSiswa = parseInt(prompt("Masukkan jumlah siswa:"));
+
+    // daftar siswa yang tidak hadir
+    let tidakHadir = [3, 7, 12, 18];
+
+    for (let i = 1; i <= jumlahSiswa; i++) {
+      if (tidakHadir.includes(i)) {
+        document.write("Siswa ke-" + i + " tidak hadir<br>");
+      } else {
+        document.write("Siswa ke-" + i + " hadir<br>");
+      }
+    }
+  </script>
+</body>
+</html>
